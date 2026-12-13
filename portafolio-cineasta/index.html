@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nombre del cineasta</title>
+<meta name="description" content="Portafolio audiovisual">
+<meta name="theme-color" content="#111111">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+<div id="site-header"></div>
+<main id="main" tabindex="-1">
+  <section class="hero" aria-label="Portada">
+    <div class="hero__media" id="hero-media">
+      <img id="hero-img" alt="" decoding="async" fetchpriority="high">
+    </div>
+    <div class="hero__shade"></div>
+    <div class="hero__grain" aria-hidden="true"></div>
+    <div class="hero__content">
+      <h1 class="hero__name" data-site="name">Nombre del cineasta</h1>
+      <p class="hero__tagline" data-site-i18n="tagline"></p>
+      <a class="hero__cta" href="portfolio.html" data-i18n="home.enter">Ver portafolio</a>
+    </div>
+    <div class="video-controls" id="hero-controls" hidden>
+      <button type="button" data-act="pause" aria-label="Pausar video">
+        <svg class="ico-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h3.5v16H7zM13.5 4H17v16h-3.5z" fill="currentColor"/></svg>
+        <svg class="ico-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z" fill="currentColor"/></svg>
+      </button>
+      <button type="button" data-act="sound" aria-label="Activar sonido">
+        <svg class="ico-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5v14l-4.5-4.5H4z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 010 7M18 6a8.5 8.5 0 010 12" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+        <svg class="ico-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5v14l-4.5-4.5H4z" fill="currentColor"/><path d="M16 9.5l5 5M21 9.5l-5 5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+      </button>
+    </div>
+  </section>
+</main>
+<div id="site-footer"></div>
+<noscript><p style="padding:120px 24px;text-align:center;color:#999">Este sitio necesita JavaScript activado. / This site needs JavaScript enabled.</p></noscript>
+<script src="site-config.js"></script>
+<script src="translations.js"></script>
+<script src="projects.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nombre del cineasta</title>
+<meta name="description" content="Portafolio audiovisual">
+<meta name="theme-color" content="#111111">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="about">
+<div id="site-header"></div>
+<main id="main" class="about" tabindex="-1">
+  <div class="about__grid">
+    <div class="about__photo media" id="about-photo"></div>
+    <div class="about__text">
+      <h1 class="about__title serif reveal" data-i18n="about.title">Sobre mí</h1>
+      <p class="about__name reveal" data-site="name"></p>
+      <section class="about__section reveal">
+        <h2 class="label" data-i18n="about.bio"></h2>
+        <div class="about__body" id="about-bio"></div>
+      </section>
+      <section class="about__section about__section--statement reveal">
+        <h2 class="label" data-i18n="about.statement"></h2>
+        <div class="about__body" id="about-statement"></div>
+      </section>
+      <section class="about__section reveal">
+        <h2 class="label" data-i18n="about.vision"></h2>
+        <div class="about__body" id="about-vision"></div>
+      </section>
+      <section class="about__section reveal">
+        <h2 class="label" data-i18n="about.disciplines"></h2>
+        <ul class="disciplines" id="about-disciplines"></ul>
+      </section>
+      <section class="about__section reveal">
+        <h2 class="label" data-i18n="about.contact"></h2>
+        <div id="about-contact"></div>
+      </section>
+    </div>
+  </div>
+</main>
+<div id="site-footer"></div>
+<noscript><p style="padding:120px 24px;text-align:center;color:#999">Este sitio necesita JavaScript activado. / This site needs JavaScript enabled.</p></noscript>
+<script src="site-config.js"></script>
+<script src="translations.js"></script>
+<script src="projects.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

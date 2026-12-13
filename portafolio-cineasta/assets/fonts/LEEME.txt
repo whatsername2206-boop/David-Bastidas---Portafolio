@@ -1,0 +1,4 @@
+FUENTES (opcional)
+El sitio funciona sin descargar fuentes: usa las que ya trae cada dispositivo.
+Si quieres una tipografía propia, copia aquí sus archivos .woff2 y sigue las
+instrucciones al inicio de styles.css (bloque "FUENTES PROPIAS").

@@ -1,0 +1,5 @@
+VIDEOS
+Aquí puedes guardar el video de portada y los videos propios (MP4) de tus proyectos.
+Ejemplo: copia "portada.mp4" aquí y en site-config.js escribe:  home_video: "assets/videos/portada.mp4"
+Recomendado: MP4 (H.264), 1280x720, menos de 8 MB, 10-30 segundos para la portada.
+Los videos largos de tus películas es mejor subirlos a Vimeo o YouTube y pegar el enlace en projects.js.

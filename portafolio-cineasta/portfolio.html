@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nombre del cineasta</title>
+<meta name="description" content="Portafolio audiovisual">
+<meta name="theme-color" content="#111111">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="portfolio">
+<div id="site-header"></div>
+<main id="main" class="portfolio" tabindex="-1">
+  <h1 class="sr-only" data-i18n="portfolio.title">Portafolio</h1>
+  <div class="filters" id="filters" role="group" data-i18n-attr="aria-label:portfolio.filters"></div>
+  <p class="sr-only" id="count" aria-live="polite"></p>
+  <div class="grid" id="grid"></div>
+  <p class="empty" id="empty" hidden></p>
+</main>
+<div id="site-footer"></div>
+<noscript><p style="padding:120px 24px;text-align:center;color:#999">Este sitio necesita JavaScript activado. / This site needs JavaScript enabled.</p></noscript>
+<script src="site-config.js"></script>
+<script src="translations.js"></script>
+<script src="projects.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
