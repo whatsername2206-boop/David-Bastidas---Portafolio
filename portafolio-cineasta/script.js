@@ -10,7 +10,7 @@
   /* ---------- Datos con protección ante errores de edición ---------- */
   const CFG = (typeof SITE !== 'undefined') ? SITE : { name: 'Nombre del cineasta', links: [] };
   const TXT = (typeof I18N !== 'undefined') ? I18N : { es: {}, en: {}, missing: { es: '[Traducción pendiente]', en: '[Translation pending]' } };
-  const CATS = (typeof CATEGORIES !== 'undefined') ? CATEGORIES : ['short film', 'documentary', 'videoclip and live sessions', 'photography', 'other'];
+  const CATS = (typeof CATEGORIES !== 'undefined') ? CATEGORIES : ['short film', 'documentary', 'videoclip and live sessions', 'other'];
   const PROJECTS_OK = (typeof PROJECTS !== 'undefined') && Array.isArray(PROJECTS);
   const seen = {};
   const LIST = PROJECTS_OK ? PROJECTS.filter(function (p) {

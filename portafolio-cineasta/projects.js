@@ -22,10 +22,9 @@
      editable ("[Traducción pendiente]").
 
    CATEGORÍAS permitidas (escríbelas exactamente así):
-     "short film"          -> Cortometraje
-     "documentary"   -> Documental
-     "videoclip and live sessions"      -> Videoclip y Sesiones en Vivo
-     "photography"   -> Fotografía
+     "short film"          -> Cortometrajes
+     "documentary"   -> Documentales
+     "videoclip and live sessions"      -> Videoclips y Live Set
      "other"         -> Otros trabajos
 
    VIDEO (video_url): pega el enlace normal de YouTube o Vimeo, o la ruta
@@ -64,7 +63,7 @@ const PROJECTS = [
     title_es: "Quebranto del Ruin",
     title_en: "The ruin's breakdown",
     year: "2026",
-    category: "film",
+    category: "short film",
     role_es: "Dirección y Guion",
     role_en: "Direction and Screenplay",
 
@@ -111,7 +110,7 @@ const PROJECTS = [
     title_es: "Ejemplo II — Interferencia",
     title_en: "Example II — Interference",
     year: "2026",
-    category: "experimental",
+    category: "other",
     role_es: "Realización [ejemplo]",
     role_en: "Production [example]",
 
@@ -154,7 +153,7 @@ const PROJECTS = [
     title_es: "Ejemplo III — Habitación",
     title_en: "Example III — Room",
     year: "2025",
-    category: "photography",
+    category: "other",
     role_es: "Fotografía [ejemplo]",
     role_en: "Photography [example]",
 
@@ -197,7 +196,7 @@ const PROJECTS = [
   //   title_es: "Título en español",
   //   title_en: "Title in English",
   //   year: "2026",
-  //   category: "shortfilm",
+  //   category: "short film",
   //   role_es: "Dirección",
   //   role_en: "Direction",
   //

@@ -40,10 +40,9 @@ const I18N = {
     "portfolio.open": "Abrir proyecto",
 
     "cat.all": "Todos",
-    "cat.short film": "Cortometraje",
-    "cat.documentary": "Documental",
-    "cat.videoclip and live sessions": "Videoclip y Sesiones en Vivo",
-    "cat.photography": "Fotografía",
+    "cat.short film": "Cortometrajes",
+    "cat.documentary": "Documentales",
+    "cat.videoclip and live sessions": "Videoclips y Live Set",
     "cat.other": "Otros trabajos",
 
     "project.year": "Año",
@@ -112,10 +111,9 @@ const I18N = {
     "portfolio.open": "Open project",
 
     "cat.all": "All",
-    "cat.short film": "Short Film",
-    "cat.documentary": "Documentary",
-    "cat.videoclip and live sessions": "Videoclip and Live Sessions",
-    "cat.photography": "Photography",
+    "cat.short film": "Short Films",
+    "cat.documentary": "Documentaries",
+    "cat.videoclip and live sessions": "Music Videos and Live Sessions",
     "cat.other": "Other Works",
 
     "project.year": "Year",
@@ -162,5 +160,5 @@ const I18N = {
 };
 
 /* Categorías en el orden en que aparecen en el filtro.
-   "id" es el código que usas en projects.js (category: "film"). No lo cambies. */
-const CATEGORIES = ["film", "experimental", "documentary", "videoart", "photography", "other"];
+   "id" es el código que usas en projects.js. */
+const CATEGORIES = ["short film", "documentary", "videoclip and live sessions", "other"];
